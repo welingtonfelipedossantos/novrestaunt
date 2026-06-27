@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Maison Doré — O restaurante mais sofisticado da cidade. Gastronomia de alto padrão, ambiente exclusivo e experiências inesquecíveis. Faça sua reserva agora.">
+<meta name="keywords" content="restaurante fino, gastronomia, reserva, jantar, chef, menu degustação, restaurante luxo">
+<meta property="og:title" content="Maison Doré — Alta Gastronomia">
+<meta property="og:description" content="Uma experiência gastronômica incomparável. Reserve sua mesa agora.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200">
+<title>Maison Doré — Alta Gastronomia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">M</div>
+    <div class="loader-line"></div>
+    <span class="loader-text">Maison Doré</span>
+  </div>
+</div>
+
+<header id="header">
+  <nav class="nav-container">
+    <a href="#inicio" class="logo" aria-label="Maison Doré - página inicial">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">Maison Doré</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio" class="nav-link">Início</a></li>
+      <li><a href="#sobre" class="nav-link">Sobre</a></li>
+      <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+      <li><a href="#promocoes" class="nav-link">Promoções</a></li>
+      <li><a href="#galeria" class="nav-link">Galeria</a></li>
+      <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+      <li><a href="#localizacao" class="nav-link">Localização</a></li>
+      <li><a href="#contato" class="nav-link">Contato</a></li>
+    </ul>
+    <a href="#reserva" class="btn-reservar" aria-label="Reservar mesa">Reservar Mesa</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Fechar menu">✕</button>
+  <ul>
+    <li><a href="#inicio" class="mobile-link">Início</a></li>
+    <li><a href="#sobre" class="mobile-link">Sobre</a></li>
+    <li><a href="#cardapio" class="mobile-link">Cardápio</a></li>
+    <li><a href="#promocoes" class="mobile-link">Promoções</a></li>
+    <li><a href="#galeria" class="mobile-link">Galeria</a></li>
+    <li><a href="#depoimentos" class="mobile-link">Depoimentos</a></li>
+    <li><a href="#localizacao" class="mobile-link">Localização</a></li>
+    <li><a href="#contato" class="mobile-link">Contato</a></li>
+    <li><a href="#reserva" class="mobile-link mobile-reservar">Reservar Mesa</a></li>
+  </ul>
+</div>
+
+<section id="inicio" class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=90" alt="Interior elegante do Maison Doré" class="hero-img" loading="eager">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal-up">✦ Alta Gastronomia desde 2009 ✦</p>
+    <h1 class="hero-title">
+      <span class="hero-line" id="heroLine1">Uma Experiência</span>
+      <span class="hero-line hero-line-italic" id="heroLine2">Inesquecível</span>
+    </h1>
+    <p class="hero-subtitle reveal-up">Onde cada prato é uma obra de arte e cada momento se transforma em memória.</p>
+    <div class="hero-ctas reveal-up">
+      <a href="#reserva" class="btn-primary">Reservar Mesa</a>
+      <a href="#cardapio" class="btn-secondary">Ver Cardápio</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Descubra</span>
+    <div class="scroll-arrow"><div class="scroll-arrow-inner"></div></div>
+  </div>
+</section>
+
+<section class="highlights">
+  <div class="container">
+    <div class="highlights-grid">
+      <div class="highlight-card reveal-up" style="--delay:0">
+        <div class="highlight-icon">⭐</div>
+        <h3>Ambiente Sofisticado</h3>
+        <p>Design exclusivo com iluminação cênica e decoração premiada.</p>
+      </div>
+      <div class="highlight-card reveal-up" style="--delay:1">
+        <div class="highlight-icon">🍽️</div>
+        <h3>Pratos Exclusivos</h3>
+        <p>Receitas autorais criadas com os melhores ingredientes do mundo.</p>
+      </div>
+      <div class="highlight-card reveal-up" style="--delay:2">
+        <div class="highlight-icon">👨‍🍳</div>
+        <h3>Chefs Premiados</h3>
+        <p>Equipe formada em Paris, Nova York e Tóquio.</p>
+      </div>
+      <div class="highlight-card reveal-up" style="--delay:3">
+        <div class="highlight-icon">🚚</div>
+        <h3>Delivery Premium</h3>
+        <p>A experiência do restaurante no conforto da sua casa.</p>
+      </div>
+      <div class="highlight-card reveal-up" style="--delay:4">
+        <div class="highlight-icon">💳</div>
+        <h3>Todas Formas de Pagamento</h3>
+        <p>Pix, cartões, crédito, débito e vouchers aceitos.</p>
+      </div>
+      <div class="highlight-card reveal-up" style="--delay:5">
+        <div class="highlight-icon">🅿️</div>
+        <h3>Estacionamento</h3>
+        <p>Valet gratuito para clientes do jantar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="about">
+  <div class="about-bg-text">MAISON</div>
+  <div class="container about-container">
+    <div class="about-image-wrap reveal-left">
+      <img src="https://images.unsplash.com/photo-1600565193348-f74bd3960c1b?w=800&q=85" alt="Chef preparando prato exclusivo" loading="lazy">
+      <div class="about-image-badge">
+        <span>Desde</span>
+        <strong>2009</strong>
+      </div>
+    </div>
+    <div class="about-content reveal-right">
+      <p class="section-eyebrow">Nossa História</p>
+      <h2 class="section-title">A Arte de Receber Bem</h2>
+      <p class="about-text">O Maison Doré nasceu de uma paixão obsessiva por gastronomia e hospitalidade. Fundado em 2009 pelo chef Édouard Martins após anos aperfeiçoando sua técnica nas cozinhas mais célebres da Europa, o restaurante rapidamente se tornou referência em alta culinária.</p>
+      <p class="about-text">Cada ingrediente é selecionado com rigor absoluto — dos produtores locais que cultivam com dedicação às importações exclusivas que completam nossas criações. Nossa filosofia é simples: respeitar a essência de cada produto e transformá-la em experiência.</p>
+      <div class="about-features">
+        <div class="about-feature"><span>✦</span> Ingredientes 100% selecionados</div>
+        <div class="about-feature"><span>✦</span> Menu sazonal renovado mensalmente</div>
+        <div class="about-feature"><span>✦</span> Atendimento personalizado</div>
+        <div class="about-feature"><span>✦</span> Adega com mais de 400 rótulos</div>
+      </div>
+      <a href="#reserva" class="btn-primary">Reserve Sua Mesa</a>
+    </div>
+  </div>
+</section>
+
+<section class="numbers">
+  <div class="container">
+    <div class="numbers-grid">
+      <div class="number-item reveal-up" style="--delay:0">
+        <span class="number-value" data-target="15">0</span><span class="number-suffix">+</span>
+        <p>Anos de Excelência</p>
+      </div>
+      <div class="number-item reveal-up" style="--delay:1">
+        <span class="number-value" data-target="50">0</span><span class="number-suffix">mil+</span>
+        <p>Clientes Satisfeitos</p>
+      </div>
+      <div class="number-item reveal-up" style="--delay:2">
+        <span class="number-value" data-target="300">0</span><span class="number-suffix">+</span>
+        <p>Avaliações 5 Estrelas</p>
+      </div>
+      <div class="number-item reveal-up" style="--delay:3">
+        <span class="number-value" data-target="98">0</span><span class="number-suffix">%</span>
+        <p>Índice de Satisfação</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cardapio" class="menu-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">Nossa Culinária</p>
+    <h2 class="section-title text-center">Cardápio</h2>
+    <p class="section-subtitle text-center">Criações autorais que celebram os melhores sabores do Brasil e do mundo.</p>
+    <div class="menu-filters">
+      <button class="menu-filter active" data-filter="all">Todos</button>
+      <button class="menu-filter" data-filter="entradas">Entradas</button>
+      <button class="menu-filter" data-filter="carnes">Carnes</button>
+      <button class="menu-filter" data-filter="massas">Massas</button>
+      <button class="menu-filter" data-filter="peixes">Peixes</button>
+      <button class="menu-filter" data-filter="sobremesas">Sobremesas</button>
+      <button class="menu-filter" data-filter="bebidas">Bebidas</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+
+      <div class="menu-card reveal-up" data-category="entradas">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=600&q=80" alt="Carpaccio de filé" loading="lazy">
+          <div class="menu-card-badge">Chef's Choice</div>
+        </div>
+        <div class="menu-card-body">
+          <h3>Carpaccio de Filé Mignon</h3>
+          <p>Finas fatias de filé com rúcula, parmesão e alcaparras em azeite trufado.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 68,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Carpaccio de Filé Mignon')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="entradas" style="--delay:1">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Ceviche especial" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Ceviche Especial da Casa</h3>
+          <p>Tilápia fresca, leite de tigre, coentro, cebola roxa e pimenta dedo-de-moça.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 58,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Ceviche Especial da Casa')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="carnes" style="--delay:2">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80" alt="Entrecôte premium" loading="lazy">
+          <div class="menu-card-badge">Premium</div>
+        </div>
+        <div class="menu-card-body">
+          <h3>Entrecôte ao Molho Bordalês</h3>
+          <p>400g de entrecôte black angus, molho bordalês, batatas rústicas e aspargos.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 148,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Entrecôte ao Molho Bordalês')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="carnes" style="--delay:0">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Cordeiro assado" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Carré de Cordeiro</h3>
+          <p>Costelas de cordeiro com crosta de ervas finas, purê de aipo e redução de vinho tinto.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 168,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Carré de Cordeiro')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="massas" style="--delay:1">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=600&q=80" alt="Tagliatelle trufado" loading="lazy">
+          <div class="menu-card-badge">Favorito</div>
+        </div>
+        <div class="menu-card-body">
+          <h3>Tagliatelle Trufado</h3>
+          <p>Massa fresca artesanal, creme de trufa negra, parmesão 36 meses e raspas de limão siciliano.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 98,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Tagliatelle Trufado')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="massas" style="--delay:2">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=600&q=80" alt="Risoto de cogumelos" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Risoto de Cogumelos Selvagens</h3>
+          <p>Arroz arbóreo, mix de cogumelos shiitake, porcini e shimeji, parmesão e azeite.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 89,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Risoto de Cogumelos Selvagens')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="peixes" style="--delay:0">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80" alt="Salmão grelhado" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Salmão Gravlax</h3>
+          <p>Filé de salmão curado, molho de mostarda e dill, blinis e crème fraîche.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 118,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Salmão Gravlax')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="sobremesas" style="--delay:1">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80" alt="Soufflé de chocolate" loading="lazy">
+          <div class="menu-card-badge">Assinatura</div>
+        </div>
+        <div class="menu-card-body">
+          <h3>Soufflé de Chocolate 70%</h3>
+          <p>Soufflé quente de chocolate belga, sorvete de baunilha e coulis de frutas vermelhas.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 48,00</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Soufflé de Chocolate 70%')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card reveal-up" data-category="bebidas" style="--delay:2">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Vinho tinto" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Vinho Reserva da Casa</h3>
+          <p>Seleção mensal do nosso sommelier. Taça ou garrafa disponível.</p>
+          <div class="menu-card-footer">
+            <span class="menu-price">R$ 38,00 / taça</span>
+            <button class="btn-pedir" onclick="openWhatsApp('Vinho Reserva da Casa')">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="promocoes" class="promo-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">Ofertas Especiais</p>
+    <h2 class="section-title text-center">Promoções</h2>
+    <div class="promo-grid">
+      <div class="promo-card reveal-up" style="--delay:0">
+        <div class="promo-badge">-30%</div>
+        <div class="promo-icon">🍷</div>
+        <h3>Jantar Romântico</h3>
+        <p>Entrada + Prato Principal + Sobremesa + Vinho para dois. Toda segunda e terça-feira.</p>
+        <div class="promo-price">
+          <span class="promo-old">R$ 280,00</span>
+          <span class="promo-new">R$ 196,00</span>
+        </div>
+        <a href="#reserva" class="btn-primary">Reservar</a>
+      </div>
+      <div class="promo-card promo-card-featured reveal-up" style="--delay:1">
+        <div class="promo-badge">Novo</div>
+        <div class="promo-icon">👨‍🍳</div>
+        <h3>Menu Degustação</h3>
+        <p>7 tempos harmonizados pelo chef Édouard. Experiência completa com maridagem de vinhos.</p>
+        <div class="promo-price">
+          <span class="promo-new">R$ 398,00</span>
+          <span class="promo-per">por pessoa</span>
+        </div>
+        <a href="#reserva" class="btn-primary">Reservar</a>
+      </div>
+      <div class="promo-card reveal-up" style="--delay:2">
+        <div class="promo-badge">Fim de Semana</div>
+        <div class="promo-icon">🥂</div>
+        <h3>Brunch Dominical</h3>
+        <p>Das 10h às 14h. Buffet completo + mimosas ilimitadas + música ao vivo.</p>
+        <div class="promo-price">
+          <span class="promo-new">R$ 148,00</span>
+          <span class="promo-per">por pessoa</span>
+        </div>
+        <a href="#reserva" class="btn-primary">Reservar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="gallery-section">
+  <p class="section-eyebrow text-center">Nosso Espaço</p>
+  <h2 class="section-title text-center">Galeria</h2>
+  <div class="gallery-carousel" id="galleryCarousel">
+    <div class="gallery-track" id="galleryTrack">
+      <div class="gallery-item" onclick="openLightbox(0)">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Salão principal" loading="lazy">
+        <div class="gallery-overlay"><span>Ver</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(1)">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Bar do restaurante" loading="lazy">
+        <div class="gallery-overlay"><span>Ver</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(2)">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Mesa posta" loading="lazy">
+        <div class="gallery-overlay"><span>Ver</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(3)">
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3960c1b?w=800&q=80" alt="Cozinha aberta" loading="lazy">
+        <div class="gallery-overlay"><span>Ver</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(4)">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Área externa" loading="lazy">
+        <div class="gallery-overlay"><span>Ver</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(5)">
+        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=800&q=80" alt="Detalhes da decoração" loading="lazy">
+        <div class="gallery-overlay"><span>Ver</span></div>
+      </div>
+    </div>
+    <button class="gallery-btn gallery-prev" id="galleryPrev" aria-label="Anterior">❮</button>
+    <button class="gallery-btn gallery-next" id="galleryNext" aria-label="Próximo">❯</button>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-overlay" onclick="closeLightbox()"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Fechar">✕</button>
+    <img src="" alt="Imagem ampliada" id="lightboxImg">
+    <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)" aria-label="Anterior">❮</button>
+    <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)" aria-label="Próximo">❯</button>
+  </div>
+</div>
+
+<section id="depoimentos" class="testimonials-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">O Que Dizem</p>
+    <h2 class="section-title text-center">Depoimentos</h2>
+    <div class="testimonials-carousel" id="testimonialsCarousel">
+      <div class="testimonials-track" id="testimonialsTrack">
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Uma experiência que vai muito além da comida. O serviço é impecável, o ambiente é deslumbrante e cada prato é uma obra de arte. Voltarei com certeza."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Ana Carolina" loading="lazy">
+            <div>
+              <strong>Ana Carolina M.</strong>
+              <span>São Paulo, SP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Levei minha esposa para jantar no aniversário dela e foi perfeito. O menu degustação é extraordinário. O sommelier escolheu vinhos que harmonizavam perfeitamente."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Roberto Alves" loading="lazy">
+            <div>
+              <strong>Roberto Alves</strong>
+              <span>Rio de Janeiro, RJ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"O melhor restaurante que já estive em toda minha vida. Impossível descrever em palavras. A trufa negra no risoto é uma experiência espiritual."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Fernanda Costa" loading="lazy">
+            <div>
+              <strong>Fernanda Costa</strong>
+              <span>Belo Horizonte, MG</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Fizemos um evento corporativo com 40 pessoas e foi simplesmente impecável. A equipe cuidou de cada detalhe com extrema profissionalidade."</p>
+          <div class="testimonial-author">
+            <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Marcelo Souza" loading="lazy">
+            <div>
+              <strong>Marcelo Souza</strong>
+              <span>Curitiba, PR</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="testimonials-dots" id="testimonialsDots"></div>
+    </div>
+  </div>
+</section>
+
+<section class="chefs-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">Nossas Estrelas</p>
+    <h2 class="section-title text-center">Os Chefs</h2>
+    <div class="chefs-grid">
+      <div class="chef-card reveal-up" style="--delay:0">
+        <div class="chef-img">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Chef Édouard Martins" loading="lazy">
+          <div class="chef-social">
+            <a href="#" aria-label="Instagram do chef">📷</a>
+            <a href="#" aria-label="Facebook do chef">📘</a>
+          </div>
+        </div>
+        <div class="chef-info">
+          <h3>Édouard Martins</h3>
+          <span>Chef Executivo</span>
+          <p>Formado pela Le Cordon Bleu em Paris. 20 anos de experiência em restaurantes com estrela Michelin.</p>
+        </div>
+      </div>
+      <div class="chef-card reveal-up" style="--delay:1">
+        <div class="chef-img">
+          <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=600&q=80" alt="Chef Isabela Torres" loading="lazy">
+          <div class="chef-social">
+            <a href="#" aria-label="Instagram da chef">📷</a>
+            <a href="#" aria-label="Facebook da chef">📘</a>
+          </div>
+        </div>
+        <div class="chef-info">
+          <h3>Isabela Torres</h3>
+          <span>Chef de Pâtisserie</span>
+          <p>Especialista em confeitaria francesa. Passou por renomadas casas em Lyon e Bruxelas.</p>
+        </div>
+      </div>
+      <div class="chef-card reveal-up" style="--delay:2">
+        <div class="chef-img">
+          <img src="https://images.unsplash.com/photo-1583394293214-0e71571dc0c4?w=600&q=80" alt="Chef Ricardo Nunes" loading="lazy">
+          <div class="chef-social">
+            <a href="#" aria-label="Instagram do chef">📷</a>
+            <a href="#" aria-label="Facebook do chef">📘</a>
+          </div>
+        </div>
+        <div class="chef-info">
+          <h3>Ricardo Nunes</h3>
+          <span>Sommelier & Bar Chef</span>
+          <p>Certificado pela WSET London. Cuida da adega e cria os coquetéis autorais da casa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="differentials-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">Por que nos escolher</p>
+    <h2 class="section-title text-center">Nossos Diferenciais</h2>
+    <div class="diff-grid">
+      <div class="diff-item reveal-up" style="--delay:0"><div class="diff-icon">🌿</div><p>Ingredientes Frescos</p></div>
+      <div class="diff-item reveal-up" style="--delay:1"><div class="diff-icon">❄️</div><p>Ambiente Climatizado</p></div>
+      <div class="diff-item reveal-up" style="--delay:2"><div class="diff-icon">📶</div><p>Wi-Fi de Alta Velocidade</p></div>
+      <div class="diff-item reveal-up" style="--delay:3"><div class="diff-icon">🚚</div><p>Delivery Premium</p></div>
+      <div class="diff-item reveal-up" style="--delay:4"><div class="diff-icon">🎉</div><p>Eventos Privados</p></div>
+      <div class="diff-item reveal-up" style="--delay:5"><div class="diff-icon">🧒</div><p>Área Infantil</p></div>
+      <div class="diff-item reveal-up" style="--delay:6"><div class="diff-icon">🅿️</div><p>Valet Gratuito</p></div>
+      <div class="diff-item reveal-up" style="--delay:7"><div class="diff-icon">🎵</div><p>Música ao Vivo</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="video-section">
+  <div class="video-inner">
+    <div class="video-bg">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1920&q=85" alt="Ambiente do restaurante" loading="lazy">
+      <div class="video-overlay"></div>
+    </div>
+    <div class="video-content">
+      <p class="section-eyebrow">Nossa Essência</p>
+      <h2 class="section-title">Conheça o Maison Doré</h2>
+      <p>Uma visita virtual ao coração do nosso restaurante.</p>
+      <button class="video-play-btn" id="videoPlayBtn" aria-label="Assistir vídeo">
+        <span class="play-icon">▶</span>
+        <span>Assistir Vídeo</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-overlay" onclick="closeVideo()"></div>
+  <div class="video-modal-content">
+    <button class="video-modal-close" onclick="closeVideo()" aria-label="Fechar vídeo">✕</button>
+    <iframe id="videoIframe" src="" title="Vídeo do restaurante Maison Doré" allowfullscreen loading="lazy"></iframe>
+  </div>
+</div>
+
+<section id="reserva" class="reservation-section">
+  <div class="container">
+    <div class="reservation-wrap">
+      <div class="reservation-left reveal-left">
+        <p class="section-eyebrow">Experiência Exclusiva</p>
+        <h2 class="section-title">Reserve sua Mesa</h2>
+        <p>Garanta sua experiência gastronômica com antecedência. Nossa equipe entrará em contato para confirmar.</p>
+        <div class="reservation-info">
+          <div class="res-info-item">
+            <span>📞</span>
+            <div>
+              <strong>Telefone</strong>
+              <p>(11) 3456-7890</p>
+            </div>
+          </div>
+          <div class="res-info-item">
+            <span>💬</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <p>(11) 99876-5432</p>
+            </div>
+          </div>
+          <div class="res-info-item">
+            <span>🕐</span>
+            <div>
+              <strong>Horário</strong>
+              <p>Ter–Dom: 12h às 15h | 19h às 23h</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reservation-form-wrap reveal-right">
+        <form class="reservation-form" id="reservationForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resNome">Nome Completo *</label>
+              <input type="text" id="resNome" name="nome" placeholder="Seu nome" required aria-required="true">
+              <span class="form-error" id="errNome"></span>
+            </div>
+            <div class="form-group">
+              <label for="resTelefone">Telefone *</label>
+              <input type="tel" id="resTelefone" name="telefone" placeholder="(11) 99999-9999" required aria-required="true">
+              <span class="form-error" id="errTelefone"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="resEmail">E-mail *</label>
+            <input type="email" id="resEmail" name="email" placeholder="seu@email.com" required aria-required="true">
+            <span class="form-error" id="errEmail"></span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="resPessoas">Nº de Pessoas *</label>
+              <select id="resPessoas" name="pessoas" required aria-required="true">
+                <option value="">Selecione</option>
+                <option>1 pessoa</option>
+                <option>2 pessoas</option>
+                <option>3 pessoas</option>
+                <option>4 pessoas</option>
+                <option>5 pessoas</option>
+                <option>6 pessoas</option>
+                <option>7 a 10 pessoas</option>
+                <option>Mais de 10</option>
+              </select>
+              <span class="form-error" id="errPessoas"></span>
+            </div>
+            <div class="form-group">
+              <label for="resData">Data *</label>
+              <input type="date" id="resData" name="data" required aria-required="true">
+              <span class="form-error" id="errData"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="resHora">Horário *</label>
+            <select id="resHora" name="hora" required aria-required="true">
+              <option value="">Selecione</option>
+              <option>12:00</option><option>12:30</option>
+              <option>13:00</option><option>13:30</option>
+              <option>14:00</option><option>14:30</option>
+              <option>19:00</option><option>19:30</option>
+              <option>20:00</option><option>20:30</option>
+              <option>21:00</option><option>21:30</option>
+              <option>22:00</option><option>22:30</option>
+            </select>
+            <span class="form-error" id="errHora"></span>
+          </div>
+          <div class="form-group">
+            <label for="resObs">Observações</label>
+            <textarea id="resObs" name="observacoes" placeholder="Alergias, ocasiões especiais, pedidos específicos..." rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Confirmar Reserva</button>
+          <div class="form-success" id="formSuccess">
+            <span>✓</span> Reserva enviada com sucesso! Entraremos em contato em breve.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="localizacao" class="location-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">Como nos encontrar</p>
+    <h2 class="section-title text-center">Localização</h2>
+  </div>
+  <div class="location-wrap">
+    <div class="location-info reveal-left">
+      <h3>Maison Doré</h3>
+      <div class="loc-item"><span>📍</span><p>Rua Augusta, 1200 — Jardins, São Paulo – SP, 01305-100</p></div>
+      <div class="loc-item"><span>📞</span><p>(11) 3456-7890</p></div>
+      <div class="loc-item"><span>📧</span><p>reservas@maisondore.com.br</p></div>
+      <div class="loc-item"><span>🕐</span>
+        <div class="hours-table">
+          <div class="hours-row"><span>Segunda</span><span class="closed">Fechado</span></div>
+          <div class="hours-row"><span>Terça a Quinta</span><span>12h–15h | 19h–23h</span></div>
+          <div class="hours-row"><span>Sexta</span><span>12h–15h | 19h–00h</span></div>
+          <div class="hours-row"><span>Sábado</span><span>12h–16h | 19h–00h</span></div>
+          <div class="hours-row"><span>Domingo</span><span>10h–16h</span></div>
+        </div>
+      </div>
+      <a href="https://maps.google.com/?q=Rua+Augusta+1200+São+Paulo" target="_blank" rel="noopener" class="btn-primary" aria-label="Como chegar ao restaurante">Como Chegar ↗</a>
+    </div>
+    <div class="location-map reveal-right">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0754046665!2d-46.6575!3d-23.5630!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5836a0c5b001%3A0x1b2c3d4e5f6a7b8c!2sRua+Augusta%2C+1200+-+Bela+Vista%2C+S%C3%A3o+Paulo+-+SP!5e0!3m2!1spt-BR!2sbr!4v1620000000000"
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" title="Mapa da localização do Maison Doré" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact-section">
+  <div class="container">
+    <p class="section-eyebrow text-center">Fale Conosco</p>
+    <h2 class="section-title text-center">Contato</h2>
+    <div class="contact-grid">
+      <a href="tel:+551134567890" class="contact-card reveal-up" style="--delay:0" aria-label="Ligar para o restaurante">
+        <div class="contact-icon">📞</div>
+        <h3>Telefone</h3>
+        <p>(11) 3456-7890</p>
+      </a>
+      <a href="https://wa.me/5511998765432" target="_blank" rel="noopener" class="contact-card reveal-up" style="--delay:1" aria-label="WhatsApp do restaurante">
+        <div class="contact-icon">💬</div>
+        <h3>WhatsApp</h3>
+        <p>(11) 99876-5432</p>
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-card reveal-up" style="--delay:2" aria-label="Instagram do restaurante">
+        <div class="contact-icon">📷</div>
+        <h3>Instagram</h3>
+        <p>@maisondore</p>
+      </a>
+      <a href="https://facebook.com" target="_blank" rel="noopener" class="contact-card reveal-up" style="--delay:3" aria-label="Facebook do restaurante">
+        <div class="contact-icon">📘</div>
+        <h3>Facebook</h3>
+        <p>/MaisonDore</p>
+      </a>
+      <a href="mailto:reservas@maisondore.com.br" class="contact-card reveal-up" style="--delay:4" aria-label="E-mail do restaurante">
+        <div class="contact-icon">📧</div>
+        <h3>E-mail</h3>
+        <p>reservas@maisondore.com.br</p>
+      </a>
+      <div class="contact-card reveal-up" style="--delay:5">
+        <div class="contact-icon">📍</div>
+        <h3>Endereço</h3>
+        <p>Rua Augusta, 1200 — Jardins, SP</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo logo-footer" aria-label="Voltar ao início">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Maison Doré</span>
+        </a>
+        <p>Uma experiência gastronômica que vai além da comida. Onde cada detalhe é pensado para encantar.</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+          <a href="https://wa.me/5511998765432" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#reserva">Reservar Mesa</a></li>
+          <li><a href="#promocoes">Promoções</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="https://wa.me/5511998765432" target="_blank" rel="noopener">Delivery</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Horários</h4>
+        <div class="footer-hours-list">
+          <div><span>Segunda</span><span class="closed">Fechado</span></div>
+          <div><span>Ter–Qui</span><span>12h–23h</span></div>
+          <div><span>Sex</span><span>12h–00h</span></div>
+          <div><span>Sáb</span><span>12h–00h</span></div>
+          <div><span>Dom</span><span>10h–16h</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 Maison Doré. Todos os direitos reservados.</p>
+      <p>Desenvolvido com ✦ para uma experiência única</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5511998765432?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva%20no%20Maison%20Doré." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contato via WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.558 4.116 1.535 5.845L.057 23.492a.75.75 0 00.927.928l5.684-1.48A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.791 9.791 0 01-5.006-1.376l-.358-.214-3.725.975.993-3.633-.234-.374A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/>
+  </svg>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
